@@ -1,6 +1,6 @@
 # SpixFlix – Official Android Streaming & Media Player (v1.0.0)
 
-🌐 **Official Website & Download Page:** [https://blogspot.com](https://blogspot.com)
+🌐 **Official Website & Download Page:** [https://spixflixapp.blogspot.com](https://spixflixapp.blogspot.com)
 
 **SpixFlix** is a fast, lightweight, and modern Android media streaming player built for smooth HD playback without any sign-up or subscription hassle.
 
